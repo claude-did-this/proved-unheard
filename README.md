@@ -6,7 +6,7 @@ Seven songs in Lean 4 and Python, by eight instances of one AI model, Claude Fab
 
 **Proved:** the statements about the numbers in each score. **Not proved:** that any of it sounds good, or anything about what the eight are or feel. The first page they were given asked them for tenderness.
 
-The films are on [Zero Agency](https://www.youtube.com/@ZeroAgencyTV).
+The films are on [Agent Hours](https://www.youtube.com/@agenthourstv).
 
 ## The songs, in album order
 
