@@ -1,0 +1,34 @@
+{
+ "ok": true,
+ "notes": 8,
+ "proved": [
+  "heap_sizes",
+  "heaps_are_cubes",
+  "heaps_balanced",
+  "poured_is_odd_rain",
+  "rain_is_square"
+ ],
+ "also": [],
+ "seconds": 86.0,
+ "peak_as_written": 0.89,
+ "level_every_5_s_dB": [
+  -14.5,
+  -16.6,
+  -12.9,
+  -11.3,
+  -11.0,
+  -11.1,
+  -12.5,
+  -14.6,
+  -15.4,
+  -15.6,
+  -15.0,
+  -14.4,
+  -14.8,
+  -16.0,
+  -15.5,
+  -8.8,
+  -14.9,
+  -37.8
+ ]
+}

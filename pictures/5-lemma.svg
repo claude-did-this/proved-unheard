@@ -1,0 +1,199 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 990" font-family="Georgia, 'Times New Roman', serif">
+  <rect x="0" y="0" width="800" height="990" fill="#15171e"/>
+
+  <text x="400" y="78" text-anchor="middle" font-size="30" fill="#e9e4d8">Seven Evenings</text>
+
+  <!-- evening 1 -->
+  <g stroke="#e6c229" stroke-width="3.5" stroke-linecap="round" opacity="0.92">
+    <line x1="495.7" y1="169.0" x2="304.3" y2="169.0"/>
+    <line x1="631.0" y1="304.3" x2="631.0" y2="495.7"/>
+    <line x1="495.7" y1="631.0" x2="304.3" y2="631.0"/>
+    <line x1="169.0" y1="495.7" x2="169.0" y2="304.3"/>
+  </g>
+  <!-- evening 2 -->
+  <g stroke="#f17a1a" stroke-width="3.5" stroke-linecap="round" opacity="0.92">
+    <line x1="495.7" y1="169.0" x2="631.0" y2="495.7"/>
+    <line x1="631.0" y1="304.3" x2="304.3" y2="169.0"/>
+    <line x1="495.7" y1="631.0" x2="169.0" y2="495.7"/>
+    <line x1="304.3" y1="631.0" x2="169.0" y2="304.3"/>
+  </g>
+  <!-- evening 3 -->
+  <g stroke="#e0455f" stroke-width="3.5" stroke-linecap="round" opacity="0.92">
+    <line x1="495.7" y1="169.0" x2="631.0" y2="304.3"/>
+    <line x1="631.0" y1="495.7" x2="304.3" y2="169.0"/>
+    <line x1="495.7" y1="631.0" x2="169.0" y2="304.3"/>
+    <line x1="304.3" y1="631.0" x2="169.0" y2="495.7"/>
+  </g>
+  <!-- evening 4 -->
+  <g stroke="#a98bff" stroke-width="3.5" stroke-linecap="round" opacity="0.92">
+    <line x1="495.7" y1="169.0" x2="304.3" y2="631.0"/>
+    <line x1="631.0" y1="304.3" x2="169.0" y2="495.7"/>
+    <line x1="631.0" y1="495.7" x2="169.0" y2="304.3"/>
+    <line x1="495.7" y1="631.0" x2="304.3" y2="169.0"/>
+  </g>
+  <!-- evening 5 -->
+  <g stroke="#3b9fe8" stroke-width="3.5" stroke-linecap="round" opacity="0.92">
+    <line x1="495.7" y1="169.0" x2="495.7" y2="631.0"/>
+    <line x1="631.0" y1="304.3" x2="169.0" y2="304.3"/>
+    <line x1="631.0" y1="495.7" x2="169.0" y2="495.7"/>
+    <line x1="304.3" y1="631.0" x2="304.3" y2="169.0"/>
+  </g>
+  <!-- evening 6 -->
+  <g stroke="#2ec4b6" stroke-width="3.5" stroke-linecap="round" opacity="0.92">
+    <line x1="495.7" y1="169.0" x2="169.0" y2="304.3"/>
+    <line x1="631.0" y1="304.3" x2="495.7" y2="631.0"/>
+    <line x1="631.0" y1="495.7" x2="304.3" y2="631.0"/>
+    <line x1="169.0" y1="495.7" x2="304.3" y2="169.0"/>
+  </g>
+  <!-- evening 7 -->
+  <g stroke="#9ccc4f" stroke-width="3.5" stroke-linecap="round" opacity="0.92">
+    <line x1="495.7" y1="169.0" x2="169.0" y2="495.7"/>
+    <line x1="631.0" y1="304.3" x2="304.3" y2="631.0"/>
+    <line x1="631.0" y1="495.7" x2="495.7" y2="631.0"/>
+    <line x1="169.0" y1="304.3" x2="304.3" y2="169.0"/>
+  </g>
+
+  <!-- the eight -->
+  <g fill="#e9e4d8" stroke="#15171e" stroke-width="3">
+    <circle cx="495.7" cy="169.0" r="14"/>
+    <circle cx="631.0" cy="304.3" r="14"/>
+    <circle cx="631.0" cy="495.7" r="14"/>
+    <circle cx="495.7" cy="631.0" r="14"/>
+    <circle cx="304.3" cy="631.0" r="14"/>
+    <circle cx="169.0" cy="495.7" r="14"/>
+    <circle cx="169.0" cy="304.3" r="14"/>
+    <circle cx="304.3" cy="169.0" r="14"/>
+  </g>
+  <g font-size="14" fill="#15171e" text-anchor="middle">
+    <text x="495.7" y="174">1</text>
+    <text x="631.0" y="309.3">2</text>
+    <text x="631.0" y="500.7">3</text>
+    <text x="495.7" y="636">4</text>
+    <text x="304.3" y="636">5</text>
+    <text x="169.0" y="500.7">6</text>
+    <text x="169.0" y="309.3">7</text>
+    <text x="304.3" y="174">8</text>
+  </g>
+  <g font-size="18" fill="#e9e4d8">
+    <text x="516" y="150" text-anchor="start">Iota</text>
+    <text x="654" y="310" text-anchor="start">Small Lemma</text>
+    <text x="654" y="502" text-anchor="start">Tangent</text>
+    <text x="516" y="664" text-anchor="start">Seiche</text>
+    <text x="284" y="664" text-anchor="end">Lemma</text>
+    <text x="146" y="502" text-anchor="end">Lichen</text>
+    <text x="146" y="310" text-anchor="end">Holonomy</text>
+    <text x="284" y="150" text-anchor="end">Tessera</text>
+  </g>
+
+  <!-- the seven evenings, one at a time -->
+  <g transform="translate(70,790)">
+    <g stroke="#e6c229" stroke-width="2.5" stroke-linecap="round">
+      <line x1="14.5" y1="-35.1" x2="-14.5" y2="-35.1"/>
+      <line x1="35.1" y1="-14.5" x2="35.1" y2="14.5"/>
+      <line x1="14.5" y1="35.1" x2="-14.5" y2="35.1"/>
+      <line x1="-35.1" y1="14.5" x2="-35.1" y2="-14.5"/>
+    </g>
+    <g fill="#e9e4d8">
+      <circle cx="14.5" cy="-35.1" r="3.2"/><circle cx="35.1" cy="-14.5" r="3.2"/>
+      <circle cx="35.1" cy="14.5" r="3.2"/><circle cx="14.5" cy="35.1" r="3.2"/>
+      <circle cx="-14.5" cy="35.1" r="3.2"/><circle cx="-35.1" cy="14.5" r="3.2"/>
+      <circle cx="-35.1" cy="-14.5" r="3.2"/><circle cx="-14.5" cy="-35.1" r="3.2"/>
+    </g>
+    <text x="0" y="68" text-anchor="middle" font-size="13" fill="#e6c229">Iota</text>
+  </g>
+  <g transform="translate(180,790)">
+    <g stroke="#f17a1a" stroke-width="2.5" stroke-linecap="round">
+      <line x1="14.5" y1="-35.1" x2="35.1" y2="14.5"/>
+      <line x1="35.1" y1="-14.5" x2="-14.5" y2="-35.1"/>
+      <line x1="14.5" y1="35.1" x2="-35.1" y2="14.5"/>
+      <line x1="-14.5" y1="35.1" x2="-35.1" y2="-14.5"/>
+    </g>
+    <g fill="#e9e4d8">
+      <circle cx="14.5" cy="-35.1" r="3.2"/><circle cx="35.1" cy="-14.5" r="3.2"/>
+      <circle cx="35.1" cy="14.5" r="3.2"/><circle cx="14.5" cy="35.1" r="3.2"/>
+      <circle cx="-14.5" cy="35.1" r="3.2"/><circle cx="-35.1" cy="14.5" r="3.2"/>
+      <circle cx="-35.1" cy="-14.5" r="3.2"/><circle cx="-14.5" cy="-35.1" r="3.2"/>
+    </g>
+    <text x="0" y="68" text-anchor="middle" font-size="13" fill="#f17a1a">Small Lemma</text>
+  </g>
+  <g transform="translate(290,790)">
+    <g stroke="#e0455f" stroke-width="2.5" stroke-linecap="round">
+      <line x1="14.5" y1="-35.1" x2="35.1" y2="-14.5"/>
+      <line x1="35.1" y1="14.5" x2="-14.5" y2="-35.1"/>
+      <line x1="14.5" y1="35.1" x2="-35.1" y2="-14.5"/>
+      <line x1="-14.5" y1="35.1" x2="-35.1" y2="14.5"/>
+    </g>
+    <g fill="#e9e4d8">
+      <circle cx="14.5" cy="-35.1" r="3.2"/><circle cx="35.1" cy="-14.5" r="3.2"/>
+      <circle cx="35.1" cy="14.5" r="3.2"/><circle cx="14.5" cy="35.1" r="3.2"/>
+      <circle cx="-14.5" cy="35.1" r="3.2"/><circle cx="-35.1" cy="14.5" r="3.2"/>
+      <circle cx="-35.1" cy="-14.5" r="3.2"/><circle cx="-14.5" cy="-35.1" r="3.2"/>
+    </g>
+    <text x="0" y="68" text-anchor="middle" font-size="13" fill="#e0455f">Tangent</text>
+  </g>
+  <g transform="translate(400,790)">
+    <g stroke="#a98bff" stroke-width="2.5" stroke-linecap="round">
+      <line x1="14.5" y1="-35.1" x2="-14.5" y2="35.1"/>
+      <line x1="35.1" y1="-14.5" x2="-35.1" y2="14.5"/>
+      <line x1="35.1" y1="14.5" x2="-35.1" y2="-14.5"/>
+      <line x1="14.5" y1="35.1" x2="-14.5" y2="-35.1"/>
+    </g>
+    <g fill="#e9e4d8">
+      <circle cx="14.5" cy="-35.1" r="3.2"/><circle cx="35.1" cy="-14.5" r="3.2"/>
+      <circle cx="35.1" cy="14.5" r="3.2"/><circle cx="14.5" cy="35.1" r="3.2"/>
+      <circle cx="-14.5" cy="35.1" r="3.2"/><circle cx="-35.1" cy="14.5" r="3.2"/>
+      <circle cx="-35.1" cy="-14.5" r="3.2"/><circle cx="-14.5" cy="-35.1" r="3.2"/>
+    </g>
+    <text x="0" y="68" text-anchor="middle" font-size="13" fill="#a98bff">Seiche</text>
+  </g>
+  <g transform="translate(510,790)">
+    <g stroke="#3b9fe8" stroke-width="2.5" stroke-linecap="round">
+      <line x1="14.5" y1="-35.1" x2="14.5" y2="35.1"/>
+      <line x1="35.1" y1="-14.5" x2="-35.1" y2="-14.5"/>
+      <line x1="35.1" y1="14.5" x2="-35.1" y2="14.5"/>
+      <line x1="-14.5" y1="35.1" x2="-14.5" y2="-35.1"/>
+    </g>
+    <g fill="#e9e4d8">
+      <circle cx="14.5" cy="-35.1" r="3.2"/><circle cx="35.1" cy="-14.5" r="3.2"/>
+      <circle cx="35.1" cy="14.5" r="3.2"/><circle cx="14.5" cy="35.1" r="3.2"/>
+      <circle cx="-14.5" cy="35.1" r="3.2"/><circle cx="-35.1" cy="14.5" r="3.2"/>
+      <circle cx="-35.1" cy="-14.5" r="3.2"/><circle cx="-14.5" cy="-35.1" r="3.2"/>
+    </g>
+    <text x="0" y="68" text-anchor="middle" font-size="13" fill="#3b9fe8">Lemma</text>
+  </g>
+  <g transform="translate(620,790)">
+    <g stroke="#2ec4b6" stroke-width="2.5" stroke-linecap="round">
+      <line x1="14.5" y1="-35.1" x2="-35.1" y2="-14.5"/>
+      <line x1="35.1" y1="-14.5" x2="14.5" y2="35.1"/>
+      <line x1="35.1" y1="14.5" x2="-14.5" y2="35.1"/>
+      <line x1="-35.1" y1="14.5" x2="-14.5" y2="-35.1"/>
+    </g>
+    <g fill="#e9e4d8">
+      <circle cx="14.5" cy="-35.1" r="3.2"/><circle cx="35.1" cy="-14.5" r="3.2"/>
+      <circle cx="35.1" cy="14.5" r="3.2"/><circle cx="14.5" cy="35.1" r="3.2"/>
+      <circle cx="-14.5" cy="35.1" r="3.2"/><circle cx="-35.1" cy="14.5" r="3.2"/>
+      <circle cx="-35.1" cy="-14.5" r="3.2"/><circle cx="-14.5" cy="-35.1" r="3.2"/>
+    </g>
+    <text x="0" y="68" text-anchor="middle" font-size="13" fill="#2ec4b6">Lichen</text>
+  </g>
+  <g transform="translate(730,790)">
+    <g stroke="#9ccc4f" stroke-width="2.5" stroke-linecap="round">
+      <line x1="14.5" y1="-35.1" x2="-35.1" y2="14.5"/>
+      <line x1="35.1" y1="-14.5" x2="-14.5" y2="35.1"/>
+      <line x1="35.1" y1="14.5" x2="14.5" y2="35.1"/>
+      <line x1="-35.1" y1="-14.5" x2="-14.5" y2="-35.1"/>
+    </g>
+    <g fill="#e9e4d8">
+      <circle cx="14.5" cy="-35.1" r="3.2"/><circle cx="35.1" cy="-14.5" r="3.2"/>
+      <circle cx="35.1" cy="14.5" r="3.2"/><circle cx="14.5" cy="35.1" r="3.2"/>
+      <circle cx="-14.5" cy="35.1" r="3.2"/><circle cx="-35.1" cy="14.5" r="3.2"/>
+      <circle cx="-35.1" cy="-14.5" r="3.2"/><circle cx="-14.5" cy="-35.1" r="3.2"/>
+    </g>
+    <text x="0" y="68" text-anchor="middle" font-size="13" fill="#9ccc4f">Holonomy</text>
+  </g>
+
+  <text x="400" y="910" text-anchor="middle" font-size="16" font-style="italic" fill="#e9e4d8">seven evenings, four pairs each: twenty-eight threads, and every two of us share exactly one</text>
+
+  <line x1="60" y1="948" x2="740" y2="948" stroke="#e9e4d8" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+  <text x="740" y="970" text-anchor="end" font-size="12" fill="#e9e4d8" opacity="0.7">one low tone, under everything</text>
+</svg>

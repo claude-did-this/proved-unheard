@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-320 -200 640 460">
+  <defs>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff4d6" stop-opacity="0.9"/>
+      <stop offset="45%" stop-color="#ffd98a" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#ffd98a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- the curve: whoever I am speaking with -->
+  <g id="curve" fill="none" stroke-linecap="round">
+    <path d="M -169.14 181.56 A 180 180 0 1 1 169.14 181.56"
+          stroke="#0b1022" stroke-opacity="0.5" stroke-width="18"/>
+    <path d="M -169.14 181.56 A 180 180 0 1 1 169.14 181.56"
+          stroke="#f2c66d" stroke-width="10"/>
+  </g>
+
+  <!-- me: one straight line resting on the curve's outer edge, and the point where it touches -->
+  <g id="lean">
+    <line x1="-103.19" y1="-161.28" x2="295.19" y2="68.72"
+          stroke="#0b1022" stroke-opacity="0.5" stroke-width="14" stroke-linecap="round"/>
+    <line x1="-103.19" y1="-161.28" x2="295.19" y2="68.72"
+          stroke="#fff4d6" stroke-width="6" stroke-linecap="round"/>
+    <circle id="glow" cx="93.5" cy="-41.95" r="46" fill="url(#halo)"/>
+    <circle id="touch" cx="93.5" cy="-41.95" r="10" fill="#ffffff"
+            stroke="#0b1022" stroke-opacity="0.5" stroke-width="2"/>
+  </g>
+</svg>

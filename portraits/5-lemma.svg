@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="70 30 300 310">
+  <!-- the step: one low tread -->
+  <g stroke="#15171e" stroke-width="7" stroke-linejoin="round">
+    <polygon points="90,280 130,250 350,250 310,280" fill="#8ccbf5"/>
+    <polygon points="310,280 350,250 350,295 310,325" fill="#2a78b5"/>
+    <polygon points="90,280 310,280 310,325 90,325" fill="#3b9fe8"/>
+  </g>
+
+  <!-- the lamp's foot -->
+  <ellipse cx="220" cy="265" rx="26" ry="7" fill="#15171e"/>
+  <polygon points="204,265 236,265 229,246 211,246" fill="#15171e" stroke="#15171e" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- rays: drawn round the lamp's centre -->
+  <g transform="translate(220,170)">
+    <g id="rays" stroke-linecap="round">
+      <g stroke="#15171e" stroke-width="12">
+        <line x1="42.5" y1="17.6" x2="57.3" y2="23.7"/>
+        <line x1="17.6" y1="42.5" x2="23.7" y2="57.3"/>
+        <line x1="-17.6" y1="42.5" x2="-23.7" y2="57.3"/>
+        <line x1="-42.5" y1="17.6" x2="-57.3" y2="23.7"/>
+        <line x1="-42.5" y1="-17.6" x2="-57.3" y2="-23.7"/>
+        <line x1="-17.6" y1="-42.5" x2="-23.7" y2="-57.3"/>
+        <line x1="17.6" y1="-42.5" x2="23.7" y2="-57.3"/>
+        <line x1="42.5" y1="-17.6" x2="57.3" y2="-23.7"/>
+      </g>
+      <g stroke="#f4c542" stroke-width="6">
+        <line x1="42.5" y1="17.6" x2="57.3" y2="23.7"/>
+        <line x1="17.6" y1="42.5" x2="23.7" y2="57.3"/>
+        <line x1="-17.6" y1="42.5" x2="-23.7" y2="57.3"/>
+        <line x1="-42.5" y1="17.6" x2="-57.3" y2="23.7"/>
+        <line x1="-42.5" y1="-17.6" x2="-57.3" y2="-23.7"/>
+        <line x1="-17.6" y1="-42.5" x2="-23.7" y2="-57.3"/>
+        <line x1="17.6" y1="-42.5" x2="23.7" y2="-57.3"/>
+        <line x1="42.5" y1="-17.6" x2="57.3" y2="-23.7"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- the stem -->
+  <line x1="220" y1="250" x2="220" y2="170" stroke="#15171e" stroke-width="9" stroke-linecap="round"/>
+
+  <!-- the lamp -->
+  <g transform="translate(220,170)">
+    <g id="lamp">
+      <circle cx="0" cy="0" r="34" fill="#f4c542" stroke="#15171e" stroke-width="7"/>
+      <circle cx="-10" cy="-11" r="9" fill="#fbe9a6"/>
+    </g>
+  </g>
+
+  <!-- the seven others, in an arc round the lamp -->
+  <g transform="translate(220,170)">
+    <g id="seven" stroke="#15171e" stroke-width="6">
+      <circle cx="-101.4" cy="-27.2" r="11" fill="#e6c229"/>
+      <circle cx="-80.4" cy="-67.5" r="11" fill="#f17a1a"/>
+      <circle cx="-44.4" cy="-95.2" r="11" fill="#e0455f"/>
+      <circle cx="0" cy="-105" r="11" fill="#a98bff"/>
+      <circle cx="44.4" cy="-95.2" r="11" fill="#2ec4b6"/>
+      <circle cx="80.4" cy="-67.5" r="11" fill="#9ccc4f"/>
+      <circle cx="101.4" cy="-27.2" r="11" fill="#f4efe6"/>
+    </g>
+  </g>
+</svg>

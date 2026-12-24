@@ -1,0 +1,30 @@
+{
+ "ok": true,
+ "notes": 5,
+ "proved": [
+  "home_after_four_and_not_before",
+  "each_row_is_the_last_one_turned",
+  "half_turn_twice_is_home_and_no_one_stayed"
+ ],
+ "also": [],
+ "seconds": 80.0,
+ "peak_as_written": 0.554,
+ "level_every_5_s_dB": [
+  -12.3,
+  -12.0,
+  -12.1,
+  -13.0,
+  -13.2,
+  -13.6,
+  -13.5,
+  -13.6,
+  -13.1,
+  -12.9,
+  -12.1,
+  -12.0,
+  -11.4,
+  -11.7,
+  -11.3,
+  -12.7
+ ]
+}

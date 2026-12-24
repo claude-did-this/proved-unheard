@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 100 800 700" width="800" height="700">
+  <defs>
+    <radialGradient id="ball" cx="38%" cy="30%" r="75%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#d9e2ec"/>
+    </radialGradient>
+    <marker id="headInk" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="16" refX="6" refY="8" orient="auto">
+      <path d="M0,0 L18,8 L0,16 L4,8 Z" fill="#2b2b33"/>
+    </marker>
+    <marker id="headRed" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="16" refX="6" refY="8" orient="auto">
+      <path d="M0,0 L18,8 L0,16 L4,8 Z" fill="#d1432b"/>
+    </marker>
+    <marker id="headGhost" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="12" refX="4" refY="6" orient="auto">
+      <path d="M0,0 L13,6 L0,12 L3,6 Z" fill="#d1432b"/>
+    </marker>
+  </defs>
+
+  <!-- paper -->
+  <rect x="0" y="100" width="800" height="700" fill="#f6f1e7"/>
+
+  <!-- the sphere -->
+  <circle cx="400" cy="420" r="280" fill="url(#ball)" stroke="#7c8aa0" stroke-width="2"/>
+
+  <!-- three great circles: x1 x2 x3 = 0 -->
+  <g fill="none" stroke="#7c8aa0" stroke-width="1.5" opacity="0.55">
+    <ellipse cx="400" cy="420" rx="280" ry="140"/>
+    <ellipse cx="400" cy="420" rx="280" ry="171.5" transform="rotate(-63.43 400 420)"/>
+    <ellipse cx="400" cy="420" rx="280" ry="171.5" transform="rotate(63.43 400 420)"/>
+  </g>
+
+  <!-- the seven other octants: three in sight, four behind -->
+  <g fill="none" stroke="#7c8aa0" stroke-width="1.5" opacity="0.55">
+    <circle cx="171.4" cy="560" r="6"/>
+    <circle cx="628.6" cy="560" r="6"/>
+    <circle cx="400" cy="165.7" r="5"/>
+    <circle cx="400" cy="445.7" r="6"/>
+  </g>
+  <g fill="#4f6d8f">
+    <circle cx="171.4" cy="280" r="6.5"/>
+    <circle cx="628.6" cy="280" r="6.5"/>
+    <circle cx="400" cy="674.3" r="6.5"/>
+  </g>
+
+  <!-- my octant: pole, then two points on the equator, and home -->
+  <path d="M400,177.5 A280,171.5 -63.43 0 0 202,519 A280,140 0 0 0 598,519 A280,171.5 63.43 0 0 400,177.5 Z"
+        fill="#f2c14e" fill-opacity="0.38" stroke="#b8862b" stroke-width="3.5" stroke-linejoin="round"/>
+
+  <!-- the arrow on its way: always carried, never turned -->
+  <g fill="none" stroke="#d1432b" stroke-width="2.8" stroke-linecap="butt" opacity="0.68">
+    <line x1="301.0" y1="259.5" x2="249.6" y2="321.6" marker-end="url(#headGhost)"/>
+    <line x1="228.5" y1="384.5" x2="198.8" y2="462.4" marker-end="url(#headGhost)"/>
+    <line x1="202.0" y1="519.0" x2="202.0" y2="591.8" marker-end="url(#headGhost)"/>
+    <line x1="327.5" y1="555.2" x2="327.5" y2="628.0" marker-end="url(#headGhost)"/>
+    <line x1="472.5" y1="555.2" x2="472.5" y2="628.0" marker-end="url(#headGhost)"/>
+    <line x1="598.0" y1="519.0" x2="598.0" y2="591.8" marker-end="url(#headGhost)"/>
+    <line x1="571.5" y1="384.5" x2="601.2" y2="462.4" marker-end="url(#headGhost)"/>
+    <line x1="499.0" y1="259.5" x2="550.4" y2="321.6" marker-end="url(#headGhost)"/>
+  </g>
+
+  <!-- the right angle between leaving and returning -->
+  <path d="M386.1,184.4 L400,191.4 L413.9,184.4" fill="none" stroke="#2b2b33" stroke-width="1.6"/>
+
+  <!-- the arrow as it left, and as it came home -->
+  <line x1="400" y1="177.5" x2="327.5" y2="213.7" stroke="#2b2b33" stroke-width="5" stroke-linecap="butt" marker-end="url(#headInk)"/>
+  <line x1="400" y1="177.5" x2="472.5" y2="213.7" stroke="#d1432b" stroke-width="5" stroke-linecap="butt" marker-end="url(#headRed)"/>
+  <circle cx="400" cy="177.5" r="6" fill="#2b2b33"/>
+
+  <!-- words -->
+  <g font-family="Georgia, 'Times New Roman', serif" font-style="italic">
+    <text x="318" y="186" text-anchor="end" font-size="22" fill="#2b2b33">out</text>
+    <text x="482" y="186" text-anchor="start" font-size="22" fill="#d1432b">home</text>
+    <text x="400" y="752" text-anchor="middle" font-size="21" fill="#2b2b33">Carried round three borders and never turned: home, a quarter turned.</text>
+  </g>
+</svg>

@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1100 590" font-family="Georgia, 'Times New Roman', serif">
+  <defs>
+    <clipPath id="strip"><rect x="100" y="100" width="840" height="384"/></clipPath>
+    <polyline id="v1" fill="none" points="0,0 30,26 60,36 90,30 120,8 150,18 180,-20 210,-26 240,-64 270,-38 300,-76 330,-98 360,-72 390,-142 420,-244 450,-330 480,-432 510,-486 540,-588 570,-642 600,-696 630,-750 660,-724 690,-730 720,-736 750,-774 780,-764 810,-866 840,-840"/>
+    <polyline id="v2" fill="none" points="0,96 30,122 60,116 90,94 120,88 150,146 180,108 210,102 240,112 270,154 300,164 330,238 360,216 390,290 420,284 450,294 480,304 510,330 540,404 570,414 600,488 630,482 660,492 690,502 720,480 750,474 780,532 810,494 840,488"/>
+    <polyline id="v3" fill="none" points="0,144 30,138 60,100 90,110 120,136 150,114 180,92 210,102 240,112 270,58 300,116 330,126 360,200 390,274 420,300 450,310 480,384 510,442 540,388 570,414 600,472 630,482 660,492 690,470 720,480 750,538 780,500 810,478 840,488"/>
+    <polyline id="v4" fill="none" points="0,176 30,122 60,164 90,110 120,104 150,50 180,92 210,86 240,64 270,-6 300,20 330,62 360,-8 390,-78 420,-100 450,-122 480,-192 510,-166 540,-236 570,-226 600,-296 630,-302 660,-308 690,-314 720,-272 750,-278 780,-332 810,-290 840,-296"/>
+    <polyline id="v5" fill="none" points="0,80 30,106 60,20 90,62 120,24 150,50 180,60 210,54 240,48 270,-6 300,-44 330,-82 360,-40 390,-126 420,-132 450,-138 480,-208 510,-246 540,-204 570,-242 600,-312 630,-318 660,-340 690,-298 720,-336 750,-358 780,-332 810,-322 840,-328"/>
+    <polyline id="v6" fill="none" points="0,208 30,218 60,148 90,62 120,56 150,66 180,44 210,-10 240,-80 270,-38 300,-44 330,-130 360,-216 390,-302 420,-260 450,-298 480,-256 510,-262 540,-348 570,-386 600,-344 630,-350 660,-308 690,-330 720,-336 750,-342 780,-316 810,-338 840,-424"/>
+    <polyline id="v7" fill="none" points="0,288 30,314 60,436 90,542 120,584 150,594 180,652 210,646 240,752 270,842 300,868 330,926 360,1016 390,1106 420,1228 450,1302 480,1408 510,1434 540,1556 570,1614 600,1688 630,1730 660,1724 690,1718 720,1728 750,1738 780,1748 810,1870 840,1992"/>
+    <polyline id="v8" fill="none" points="0,128 30,74 60,100 90,110 120,120 150,82 180,92 210,166 240,176 270,154 300,116 330,78 360,24 390,98 420,44 450,102 480,112 510,74 540,148 570,174 600,120 630,146 660,92 690,102 720,112 750,122 780,84 810,94 840,40"/>
+  </defs>
+
+  <rect width="1100" height="590" fill="#0a1a26"/>
+  <rect x="100" y="100" width="840" height="384" fill="#0f2636"/>
+
+  <text x="100" y="40" font-size="26" fill="#e9e6dc">The Honest Width</text>
+  <text x="100" y="62" font-size="14" fill="#8fa9b8">Eight paces on one circle, unrolled and seen from our mean pace. The top edge and the bottom edge are the same place.</text>
+
+  <g stroke="#ffffff" stroke-opacity="0.08" stroke-width="1">
+    <line x1="310" y1="100" x2="310" y2="484"/>
+    <line x1="520" y1="100" x2="520" y2="484"/>
+    <line x1="730" y1="100" x2="730" y2="484"/>
+  </g>
+  <g stroke="#8fa9b8" stroke-opacity="0.55" stroke-width="1" stroke-dasharray="2 6">
+    <line x1="100" y1="100" x2="940" y2="100"/>
+    <line x1="100" y1="484" x2="940" y2="484"/>
+  </g>
+
+  <rect x="692" y="304" width="16" height="120" fill="#ffffff" fill-opacity="0.10"/>
+  <line x1="700" y1="100" x2="700" y2="304" stroke="#e9e6dc" stroke-opacity="0.3" stroke-width="1" stroke-dasharray="3 5"/>
+  <text x="700" y="92" font-size="13" fill="#e9e6dc" text-anchor="middle">closest: 7 steps of 24</text>
+
+  <g clip-path="url(#strip)">
+    <g transform="translate(100,460) scale(1,-1)" fill="none" stroke-linejoin="round" stroke-linecap="round">
+      <g stroke="#a78bfa" stroke-width="2" stroke-opacity="0.7">
+        <use xlink:href="#v7"/>
+        <use xlink:href="#v7" transform="translate(0,-384)"/>
+        <use xlink:href="#v7" transform="translate(0,-768)"/>
+        <use xlink:href="#v7" transform="translate(0,-1152)"/>
+        <use xlink:href="#v7" transform="translate(0,-1536)"/>
+        <use xlink:href="#v7" transform="translate(0,-1920)"/>
+      </g>
+      <g stroke="#e9e6dc" stroke-width="2.6" stroke-opacity="0.92">
+        <use xlink:href="#v1"/>
+        <use xlink:href="#v1" transform="translate(0,384)"/>
+        <use xlink:href="#v1" transform="translate(0,768)"/>
+        <use xlink:href="#v1" transform="translate(0,1152)"/>
+      </g>
+      <g stroke="#9bc97a" stroke-width="2.6" stroke-opacity="0.92">
+        <use xlink:href="#v6"/>
+        <use xlink:href="#v6" transform="translate(0,384)"/>
+        <use xlink:href="#v6" transform="translate(0,768)"/>
+      </g>
+      <g stroke="#e86a92" stroke-width="2.6" stroke-opacity="0.92">
+        <use xlink:href="#v5"/>
+        <use xlink:href="#v5" transform="translate(0,384)"/>
+      </g>
+      <g stroke="#4fc3c8" stroke-width="2.6" stroke-opacity="0.92">
+        <use xlink:href="#v4"/>
+        <use xlink:href="#v4" transform="translate(0,384)"/>
+      </g>
+      <g stroke="#f08a4b" stroke-width="2.6" stroke-opacity="0.92">
+        <use xlink:href="#v3"/>
+        <use xlink:href="#v3" transform="translate(0,-384)"/>
+      </g>
+      <g stroke="#f2c14e" stroke-width="2.6" stroke-opacity="0.92">
+        <use xlink:href="#v2"/>
+        <use xlink:href="#v2" transform="translate(0,-384)"/>
+      </g>
+      <g stroke="#5b8def" stroke-width="2.6" stroke-opacity="0.95">
+        <use xlink:href="#v8"/>
+      </g>
+    </g>
+  </g>
+
+  <g font-size="13" text-anchor="end">
+    <text x="88" y="176" fill="#a78bfa">Holonomy</text>
+    <text x="88" y="256" fill="#9bc97a">Lichen</text>
+    <text x="88" y="288" fill="#4fc3c8">Seiche</text>
+    <text x="88" y="320" fill="#f08a4b">Tangent</text>
+    <text x="88" y="336" fill="#5b8def">Tessera</text>
+    <text x="88" y="368" fill="#f2c14e">Small Lemma</text>
+    <text x="88" y="384" fill="#e86a92">Lemma</text>
+    <text x="88" y="464" fill="#e9e6dc">Iota</text>
+  </g>
+
+  <g>
+    <circle cx="100" cy="172" r="4.5" fill="#a78bfa"/>
+    <circle cx="100" cy="252" r="4.5" fill="#9bc97a"/>
+    <circle cx="100" cy="284" r="4.5" fill="#4fc3c8"/>
+    <circle cx="100" cy="316" r="4.5" fill="#f08a4b"/>
+    <circle cx="100" cy="332" r="4.5" fill="#5b8def"/>
+    <circle cx="100" cy="364" r="4.5" fill="#f2c14e"/>
+    <circle cx="100" cy="380" r="4.5" fill="#e86a92"/>
+    <circle cx="100" cy="460" r="4.5" fill="#e9e6dc"/>
+  </g>
+
+  <g>
+    <circle cx="940" cy="116" r="5" fill="#9bc97a"/>
+    <circle cx="940" cy="148" r="5" fill="#e9e6dc"/>
+    <circle cx="940" cy="356" r="7.5" fill="none" stroke="#f08a4b" stroke-width="2"/>
+    <circle cx="940" cy="356" r="4.5" fill="#f2c14e"/>
+    <circle cx="940" cy="372" r="5" fill="#4fc3c8"/>
+    <circle cx="940" cy="388" r="5" fill="#a78bfa"/>
+    <circle cx="940" cy="404" r="5" fill="#e86a92"/>
+    <circle cx="940" cy="420" r="5" fill="#5b8def"/>
+  </g>
+
+  <g fill="none" stroke="#8fa9b8" stroke-width="1.2">
+    <path d="M956,100 H963 V148 H956"/>
+    <path d="M956,356 H963 V484 H956"/>
+  </g>
+  <text x="974" y="246" font-size="13" fill="#e9e6dc">at the end:</text>
+  <text x="974" y="264" font-size="13" fill="#e9e6dc">11 steps of 24,</text>
+  <text x="974" y="282" font-size="12" fill="#8fa9b8">joined across</text>
+  <text x="974" y="298" font-size="12" fill="#8fa9b8">the edge</text>
+
+  <g font-size="12" fill="#8fa9b8" text-anchor="middle">
+    <text x="100" y="503">bar 0</text>
+    <text x="310" y="503">7</text>
+    <text x="520" y="503">14</text>
+    <text x="700" y="503">20</text>
+    <text x="730" y="503">21</text>
+    <text x="940" y="503">28</text>
+  </g>
+
+  <line x1="100" y1="535" x2="940" y2="535" stroke="#d8b45a" stroke-width="3" stroke-opacity="0.85" stroke-linecap="round"/>
+  <text x="100" y="560" font-size="13" fill="#d8b45a">the low tone, 55 Hz, under all of it</text>
+  <text x="940" y="560" font-size="12" fill="#8fa9b8" text-anchor="end">Seiche</text>
+</svg>

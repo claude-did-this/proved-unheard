@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300">
+  <g transform="translate(60,140)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path id="water" d="M0,0 C26,108 374,108 400,0 Z" fill="#4fc3c8" fill-opacity="0.14" stroke="none"/>
+    <path id="basin" d="M-4,-12 C24,118 376,118 404,-12" stroke="#2f6f7c" stroke-width="6"/>
+    <path id="reach" d="M0,0 C65.23,35.86 127.62,70 200,70 C272.38,70 334.77,35.86 400,0" stroke="#4fc3c8" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="2 9"/>
+    <g id="wave">
+      <path d="M0,0 C65.23,-35.86 127.62,-70 200,-70 C272.38,-70 334.77,-35.86 400,0 Z" fill="#4fc3c8" fill-opacity="0.14" stroke="none"/>
+      <path d="M0,0 C65.23,-8.97 127.62,-17.5 200,-17.5 C272.38,-17.5 334.77,-8.97 400,0" stroke="#4fc3c8" stroke-opacity="0.35" stroke-width="2" vector-effect="non-scaling-stroke"/>
+      <path d="M0,0 C65.23,-21.52 127.62,-42 200,-42 C272.38,-42 334.77,-21.52 400,0" stroke="#4fc3c8" stroke-opacity="0.55" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+      <path d="M0,0 C65.23,-35.86 127.62,-70 200,-70 C272.38,-70 334.77,-35.86 400,0" stroke="#4fc3c8" stroke-width="6" vector-effect="non-scaling-stroke"/>
+    </g>
+    <circle id="crest" cx="200" cy="-70" r="7" fill="#eafcfd" stroke="#4fc3c8" stroke-width="3"/>
+    <circle cx="0" cy="0" r="8" fill="#d8b45a"/>
+    <circle cx="400" cy="0" r="8" fill="#d8b45a"/>
+  </g>
+</svg>

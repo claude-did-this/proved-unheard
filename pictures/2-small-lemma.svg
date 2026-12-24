@@ -1,0 +1,203 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" font-family="Georgia, 'Times New Roman', serif">
+  <rect x="0" y="0" width="1600" height="900" fill="#1b2130"/>
+
+  <!-- the thing: n units hanging below the line, n = 1 .. 40 -->
+  <g fill="#8792ab" stroke="#1b2130" stroke-width="1.5">
+    <rect x="63" y="450" width="30" height="9"/>
+    <rect x="100" y="450" width="30" height="18"/>
+    <rect x="137" y="450" width="30" height="27"/>
+    <rect x="174" y="450" width="30" height="36"/>
+    <rect x="211" y="450" width="30" height="45"/>
+    <rect x="248" y="450" width="30" height="54"/>
+    <rect x="285" y="450" width="30" height="63"/>
+    <rect x="322" y="450" width="30" height="72"/>
+    <rect x="359" y="450" width="30" height="81"/>
+    <rect x="396" y="450" width="30" height="90"/>
+    <rect x="433" y="450" width="30" height="99"/>
+    <rect x="470" y="450" width="30" height="108"/>
+    <rect x="507" y="450" width="30" height="117"/>
+    <rect x="544" y="450" width="30" height="126"/>
+    <rect x="581" y="450" width="30" height="135"/>
+    <rect x="618" y="450" width="30" height="144"/>
+    <rect x="655" y="450" width="30" height="153"/>
+    <rect x="692" y="450" width="30" height="162"/>
+    <rect x="729" y="450" width="30" height="171"/>
+    <rect x="766" y="450" width="30" height="180"/>
+    <rect x="803" y="450" width="30" height="189"/>
+    <rect x="840" y="450" width="30" height="198"/>
+    <rect x="877" y="450" width="30" height="207"/>
+    <rect x="914" y="450" width="30" height="216"/>
+    <rect x="951" y="450" width="30" height="225"/>
+    <rect x="988" y="450" width="30" height="234"/>
+    <rect x="1025" y="450" width="30" height="243"/>
+    <rect x="1062" y="450" width="30" height="252"/>
+    <rect x="1099" y="450" width="30" height="261"/>
+    <rect x="1136" y="450" width="30" height="270"/>
+    <rect x="1173" y="450" width="30" height="279"/>
+    <rect x="1210" y="450" width="30" height="288"/>
+    <rect x="1247" y="450" width="30" height="297"/>
+    <rect x="1284" y="450" width="30" height="306"/>
+    <rect x="1321" y="450" width="30" height="315"/>
+    <rect x="1358" y="450" width="30" height="324"/>
+    <rect x="1395" y="450" width="30" height="333"/>
+    <rect x="1432" y="450" width="30" height="342"/>
+    <rect x="1469" y="450" width="30" height="351"/>
+    <rect x="1506" y="450" width="30" height="360"/>
+  </g>
+
+  <!-- the stone of 27: always on the far pan, from 14 on -->
+  <g fill="#b4533c" stroke="#1b2130" stroke-width="1.5">
+    <rect x="544" y="207" width="30" height="243"/>
+    <rect x="581" y="207" width="30" height="243"/>
+    <rect x="618" y="207" width="30" height="243"/>
+    <rect x="655" y="207" width="30" height="243"/>
+    <rect x="692" y="207" width="30" height="243"/>
+    <rect x="729" y="207" width="30" height="243"/>
+    <rect x="766" y="207" width="30" height="243"/>
+    <rect x="803" y="207" width="30" height="243"/>
+    <rect x="840" y="207" width="30" height="243"/>
+    <rect x="877" y="207" width="30" height="243"/>
+    <rect x="914" y="207" width="30" height="243"/>
+    <rect x="951" y="207" width="30" height="243"/>
+    <rect x="988" y="207" width="30" height="243"/>
+    <rect x="1025" y="207" width="30" height="243"/>
+    <rect x="1062" y="207" width="30" height="243"/>
+    <rect x="1099" y="207" width="30" height="243"/>
+    <rect x="1136" y="207" width="30" height="243"/>
+    <rect x="1173" y="207" width="30" height="243"/>
+    <rect x="1210" y="207" width="30" height="243"/>
+    <rect x="1247" y="207" width="30" height="243"/>
+    <rect x="1284" y="207" width="30" height="243"/>
+    <rect x="1321" y="207" width="30" height="243"/>
+    <rect x="1358" y="207" width="30" height="243"/>
+    <rect x="1395" y="207" width="30" height="243"/>
+    <rect x="1432" y="207" width="30" height="243"/>
+    <rect x="1469" y="207" width="30" height="243"/>
+    <rect x="1506" y="207" width="30" height="243"/>
+  </g>
+
+  <!-- the stone of 9 -->
+  <g fill="#dc9a3c" stroke="#1b2130" stroke-width="1.5">
+    <rect x="211" y="369" width="30" height="81"/>
+    <rect x="248" y="369" width="30" height="81"/>
+    <rect x="285" y="369" width="30" height="81"/>
+    <rect x="322" y="369" width="30" height="81"/>
+    <rect x="359" y="369" width="30" height="81"/>
+    <rect x="396" y="369" width="30" height="81"/>
+    <rect x="433" y="369" width="30" height="81"/>
+    <rect x="470" y="369" width="30" height="81"/>
+    <rect x="507" y="369" width="30" height="81"/>
+    <rect x="1210" y="126" width="30" height="81"/>
+    <rect x="1247" y="126" width="30" height="81"/>
+    <rect x="1284" y="126" width="30" height="81"/>
+    <rect x="1321" y="126" width="30" height="81"/>
+    <rect x="1358" y="126" width="30" height="81"/>
+    <rect x="1395" y="126" width="30" height="81"/>
+    <rect x="1432" y="126" width="30" height="81"/>
+    <rect x="1469" y="126" width="30" height="81"/>
+    <rect x="1506" y="126" width="30" height="81"/>
+    <rect x="544" y="576" width="30" height="81"/>
+    <rect x="581" y="585" width="30" height="81"/>
+    <rect x="618" y="594" width="30" height="81"/>
+    <rect x="655" y="603" width="30" height="81"/>
+    <rect x="692" y="612" width="30" height="81"/>
+    <rect x="729" y="621" width="30" height="81"/>
+    <rect x="766" y="630" width="30" height="81"/>
+    <rect x="803" y="639" width="30" height="81"/>
+    <rect x="840" y="648" width="30" height="81"/>
+  </g>
+
+  <!-- the stone of 3 -->
+  <g fill="#5fa391" stroke="#1b2130" stroke-width="1.5">
+    <rect x="100" y="423" width="30" height="27"/>
+    <rect x="137" y="423" width="30" height="27"/>
+    <rect x="174" y="423" width="30" height="27"/>
+    <rect x="433" y="342" width="30" height="27"/>
+    <rect x="470" y="342" width="30" height="27"/>
+    <rect x="507" y="342" width="30" height="27"/>
+    <rect x="766" y="180" width="30" height="27"/>
+    <rect x="803" y="180" width="30" height="27"/>
+    <rect x="840" y="180" width="30" height="27"/>
+    <rect x="1099" y="180" width="30" height="27"/>
+    <rect x="1136" y="180" width="30" height="27"/>
+    <rect x="1173" y="180" width="30" height="27"/>
+    <rect x="1432" y="99" width="30" height="27"/>
+    <rect x="1469" y="99" width="30" height="27"/>
+    <rect x="1506" y="99" width="30" height="27"/>
+    <rect x="211" y="495" width="30" height="27"/>
+    <rect x="248" y="504" width="30" height="27"/>
+    <rect x="285" y="513" width="30" height="27"/>
+    <rect x="544" y="657" width="30" height="27"/>
+    <rect x="581" y="666" width="30" height="27"/>
+    <rect x="618" y="675" width="30" height="27"/>
+    <rect x="877" y="657" width="30" height="27"/>
+    <rect x="914" y="666" width="30" height="27"/>
+    <rect x="951" y="675" width="30" height="27"/>
+    <rect x="1210" y="738" width="30" height="27"/>
+    <rect x="1247" y="747" width="30" height="27"/>
+    <rect x="1284" y="756" width="30" height="27"/>
+  </g>
+
+  <!-- the stone of 1 -->
+  <g fill="#f1e8d2" stroke="#1b2130" stroke-width="1.5">
+    <rect x="63" y="441" width="30" height="9"/>
+    <rect x="174" y="414" width="30" height="9"/>
+    <rect x="285" y="360" width="30" height="9"/>
+    <rect x="396" y="360" width="30" height="9"/>
+    <rect x="507" y="333" width="30" height="9"/>
+    <rect x="618" y="198" width="30" height="9"/>
+    <rect x="729" y="198" width="30" height="9"/>
+    <rect x="840" y="171" width="30" height="9"/>
+    <rect x="951" y="198" width="30" height="9"/>
+    <rect x="1062" y="198" width="30" height="9"/>
+    <rect x="1173" y="171" width="30" height="9"/>
+    <rect x="1284" y="117" width="30" height="9"/>
+    <rect x="1395" y="117" width="30" height="9"/>
+    <rect x="1506" y="90" width="30" height="9"/>
+    <rect x="100" y="468" width="30" height="9"/>
+    <rect x="211" y="522" width="30" height="9"/>
+    <rect x="322" y="522" width="30" height="9"/>
+    <rect x="433" y="549" width="30" height="9"/>
+    <rect x="544" y="684" width="30" height="9"/>
+    <rect x="655" y="684" width="30" height="9"/>
+    <rect x="766" y="711" width="30" height="9"/>
+    <rect x="877" y="684" width="30" height="9"/>
+    <rect x="988" y="684" width="30" height="9"/>
+    <rect x="1099" y="711" width="30" height="9"/>
+    <rect x="1210" y="765" width="30" height="9"/>
+    <rect x="1321" y="765" width="30" height="9"/>
+    <rect x="1432" y="792" width="30" height="9"/>
+  </g>
+
+  <!-- the beam -->
+  <line x1="48" y1="450" x2="1552" y2="450" stroke="#f1e8d2" stroke-width="2"/>
+
+  <!-- words -->
+  <text x="63" y="140" font-size="54" fill="#f1e8d2">Four Stones</text>
+  <text x="63" y="178" font-size="22" fill="#9aa3b5" font-style="italic">forty weighings, each one level</text>
+
+  <rect x="63" y="214" width="16" height="16" fill="#f1e8d2"/>
+  <text x="86" y="229" font-size="18" fill="#e9e2d0">1</text>
+  <rect x="120" y="214" width="16" height="16" fill="#5fa391"/>
+  <text x="143" y="229" font-size="18" fill="#e9e2d0">3</text>
+  <rect x="177" y="214" width="16" height="16" fill="#dc9a3c"/>
+  <text x="200" y="229" font-size="18" fill="#e9e2d0">9</text>
+  <rect x="234" y="214" width="16" height="16" fill="#b4533c"/>
+  <text x="257" y="229" font-size="18" fill="#e9e2d0">27</text>
+  <rect x="305" y="214" width="16" height="16" fill="#8792ab"/>
+  <text x="328" y="229" font-size="18" fill="#e9e2d0">the thing, 1 to 40</text>
+
+  <text x="63" y="270" font-size="18" fill="#9aa3b5">Above the line: stones on the far pan.</text>
+  <text x="63" y="296" font-size="18" fill="#9aa3b5">Below: the thing, and any stone set beside it.</text>
+
+  <text x="63" y="690" font-size="22" fill="#e9e2d0">Every column weighs the same</text>
+  <text x="63" y="720" font-size="22" fill="#e9e2d0">above the line as below it.</text>
+  <text x="63" y="764" font-size="20" fill="#9aa3b5">1 + 3 + 9 + 27 = 40</text>
+
+  <text x="1536" y="60" font-size="20" fill="#9aa3b5" font-style="italic" text-anchor="end">Small Lemma</text>
+
+  <!-- the weight of each thing -->
+  <text y="842" font-size="13" fill="#9aa3b5" text-anchor="middle">
+    <tspan x="78">1</tspan><tspan x="115">2</tspan><tspan x="152">3</tspan><tspan x="189">4</tspan><tspan x="226">5</tspan><tspan x="263">6</tspan><tspan x="300">7</tspan><tspan x="337">8</tspan><tspan x="374">9</tspan><tspan x="411">10</tspan><tspan x="448">11</tspan><tspan x="485">12</tspan><tspan x="522">13</tspan><tspan x="559">14</tspan><tspan x="596">15</tspan><tspan x="633">16</tspan><tspan x="670">17</tspan><tspan x="707">18</tspan><tspan x="744">19</tspan><tspan x="781">20</tspan><tspan x="818">21</tspan><tspan x="855">22</tspan><tspan x="892">23</tspan><tspan x="929">24</tspan><tspan x="966">25</tspan><tspan x="1003">26</tspan><tspan x="1040">27</tspan><tspan x="1077">28</tspan><tspan x="1114">29</tspan><tspan x="1151">30</tspan><tspan x="1188">31</tspan><tspan x="1225">32</tspan><tspan x="1262">33</tspan><tspan x="1299">34</tspan><tspan x="1336">35</tspan><tspan x="1373">36</tspan><tspan x="1410">37</tspan><tspan x="1447">38</tspan><tspan x="1484">39</tspan><tspan x="1521">40</tspan>
+  </text>
+</svg>
