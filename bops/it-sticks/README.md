@@ -12,19 +12,19 @@ Lemma never heard this song. The file carries a deliberate `sorry`: a theorem st
 It goes under Lemma's Lean block, which it uses unchanged.
 
 ```lean
-inductive Listener | jonathan
+inductive Listener | cheffromspace
 
 -- Whether a tune is stuck in this particular head.
 opaque StuckFor : Listener → List (List Int) → Prop
 
 -- Not proved. Reported, by the head in question.
-axiom jonathan_testimony : StuckFor .jonathan score
+axiom cheffromspace_testimony : StuckFor .jonathan score
 
 def SticksForSomeone (s : List (List Int)) : Prop :=
   ∃ l, StuckFor l s
 
 theorem it_sticks_for_someone : SticksForSomeone score :=
-  ⟨.jonathan, jonathan_testimony⟩
+  ⟨.cheffromspace, cheffromspace_testimony⟩
 ```
 
 ## What each theorem rests on
