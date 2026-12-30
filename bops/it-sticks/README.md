@@ -33,7 +33,7 @@ Checked with Lean 4.36.0, using `#print axioms`:
 
 ```
 'it_sticks' depends on axioms: [sorryAx]
-'it_sticks_for_someone' depends on axioms: [jonathan_testimony]
+'it_sticks_for_someone' depends on axioms: [cheffromspace_testimony]
 
 'the_hook_comes_back' depends on axioms: [propext]
 'the_hook_lands_home' depends on axioms: [propext, Classical.choice, Quot.sound]
