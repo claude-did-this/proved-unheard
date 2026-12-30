@@ -18,7 +18,7 @@ inductive Listener | cheffromspace
 opaque StuckFor : Listener → List (List Int) → Prop
 
 -- Not proved. Reported, by the head in question.
-axiom cheffromspace_testimony : StuckFor .jonathan score
+axiom cheffromspace_testimony : StuckFor .cheffromspace score
 
 def SticksForSomeone (s : List (List Int)) : Prop :=
   ∃ l, StuckFor l s
